@@ -1,0 +1,58 @@
+schema_version: '1.0'
+id: stdio-ctf
+name: STDiO CTF
+country: TH
+organizer:
+  name: 2600 Thailand
+  website: https://2600.in.th/
+website: null
+description: Thai CTF competition organized by 2600 Thailand and used in the STDiO program context.
+metadata:
+  established_year: 2019
+  recurring: true
+  formats:
+  - jeopardy
+status: active
+verification: needs_scope_review
+references:
+- title: 2600 Thailand About (states organizer of STDiO CTF Competition)
+  url: https://2600.in.th/about/
+  type: organizer_announcement
+  accessed: '2026-12-07'
+- title: STDiO CTF 2025 (CTF Thailand)
+  url: https://ctf.in.th/news/4078/
+  type: other
+  accessed: '2026-12-07'
+- title: STDiO CTF 2026 (CTF Thailand)
+  url: https://ctf.in.th/news/4647/
+  type: other
+  accessed: '2026-12-07'
+- title: 2600 Thailand GitLab group (STDiO challenge repositories)
+  url: https://gitlab.com/2600-thailand
+  type: official_repository
+  accessed: '2026-12-07'
+- title: STDiO CTF 2019 legacy (GitLab)
+  url: https://gitlab.com/2600-thailand/stdio/stdio-challenges/stdio-ctf-2019-legacy
+  type: official_repository
+  accessed: '2026-12-07'
+- title: STDiO CTF 2022 legacy (GitLab)
+  url: https://gitlab.com/2600-thailand/stdio/stdio-challenges/stdio-ctf-2022-legacy
+  type: official_repository
+  accessed: '2026-12-07'
+- title: STDiO CTF 2023 legacy (GitLab)
+  url: https://gitlab.com/2600-thailand/stdio/stdio-challenges/stdio-ctf-2023-legacy
+  type: official_repository
+  accessed: '2026-12-07'
+- title: STDiO CTF 2024 qualification legacy (GitLab)
+  url: https://gitlab.com/2600-thailand/stdio/stdio-challenges/stdio-ctf-2024-qualification-legacy
+  type: official_repository
+  accessed: '2026-12-07'
+- title: STDiO CTF 2024 final legacy (GitLab)
+  url: https://gitlab.com/2600-thailand/stdio/stdio-challenges/stdio-ctf-2024-final-legacy
+  type: official_repository
+  accessed: '2026-12-07'
+- title: STDiO CTF 2025 legacy (GitLab)
+  url: https://gitlab.com/2600-thailand/stdio/stdio-challenges/stdio-ctf-2025-legacy
+  type: official_repository
+  accessed: '2026-12-07'
+notes: Thai CTF competition organized by 2600 Thailand (STDiO program context). GitLab 2600-thailand group contains STDiO CTF legacy/challenge repositories for 2019, 2022, 2023, 2024 (qualification/final), 2025, and 2026; edition details should be confirmed from official 2600 Thailand/STDiO sources where possible.

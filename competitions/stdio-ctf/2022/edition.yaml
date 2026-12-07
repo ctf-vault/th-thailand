@@ -1,0 +1,24 @@
+schema_version: '1.0'
+id: stdio-ctf-2022
+competition_id: stdio-ctf
+year: 2022
+name: STDiO CTF 2022
+status: unknown
+verification: needs_scope_review
+dates:
+  start: null
+  end: null
+statistics:
+  participant_count: null
+  challenge_count: null
+references:
+- title: STDiO CTF 2022 legacy (GitLab)
+  url: https://gitlab.com/2600-thailand/stdio/stdio-challenges/stdio-ctf-2022-legacy
+  type: official_repository
+  accessed: '2026-12-07'
+- title: 2600 Thailand About (organizer of STDiO CTF Competition)
+  url: https://2600.in.th/about/
+  type: organizer_announcement
+  accessed: '2026-12-07'
+challenge_materials_imported: false
+notes: Edition evidenced by 2600 Thailand GitLab legacy repository. Exact schedule/format/details need confirmation from official 2600 Thailand/STDiO sources.

@@ -1,4 +1,82 @@
 {
-  "competitions": [],
+  "competitions": [
+    {
+      "editions": [
+        {
+          "divisions": [],
+          "name": "Cyber Hero Nakorn Chiang Rai CTF 2026",
+          "path": "competitions/cyber-hero-nakorn-chiang-rai-ctf/2026",
+          "rounds": [],
+          "year": 2026
+        }
+      ],
+      "id": "cyber-hero-nakorn-chiang-rai-ctf",
+      "name": "Cyber Hero Nakorn Chiang Rai CTF",
+      "path": "competitions/cyber-hero-nakorn-chiang-rai-ctf"
+    },
+    {
+      "editions": [
+        {
+          "divisions": [],
+          "name": "IT RERU Cyber Hackathon 2026 #2",
+          "path": "competitions/it-reru-cyber-hackathon/2026",
+          "rounds": [],
+          "year": 2026
+        }
+      ],
+      "id": "it-reru-cyber-hackathon",
+      "name": "IT RERU Cyber Hackathon",
+      "path": "competitions/it-reru-cyber-hackathon"
+    },
+    {
+      "editions": [
+        {
+          "divisions": [],
+          "name": "STDiO CTF 2019",
+          "path": "competitions/stdio-ctf/2019",
+          "rounds": [],
+          "year": 2019
+        },
+        {
+          "divisions": [],
+          "name": "STDiO CTF 2022",
+          "path": "competitions/stdio-ctf/2022",
+          "rounds": [],
+          "year": 2022
+        },
+        {
+          "divisions": [],
+          "name": "STDiO CTF 2023",
+          "path": "competitions/stdio-ctf/2023",
+          "rounds": [],
+          "year": 2023
+        },
+        {
+          "divisions": [],
+          "name": "STDiO CTF 2024",
+          "path": "competitions/stdio-ctf/2024",
+          "rounds": [],
+          "year": 2024
+        },
+        {
+          "divisions": [],
+          "name": "STDiO CTF 2025",
+          "path": "competitions/stdio-ctf/2025",
+          "rounds": [],
+          "year": 2025
+        },
+        {
+          "divisions": [],
+          "name": "STDiO CTF 2026",
+          "path": "competitions/stdio-ctf/2026",
+          "rounds": [],
+          "year": 2026
+        }
+      ],
+      "id": "stdio-ctf",
+      "name": "STDiO CTF",
+      "path": "competitions/stdio-ctf"
+    }
+  ],
   "schema_version": "1.0"
 }
