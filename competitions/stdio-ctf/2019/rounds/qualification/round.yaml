@@ -1,0 +1,16 @@
+schema_version: "1.0"
+id: stdio-ctf-2019-qualification
+competition_id: stdio-ctf
+edition_id: stdio-ctf-2019
+division_id: null
+name: Quantification Round
+type: qualification
+delivery: null
+dates:
+  start: null
+  end: null
+verification: needs_scope_review
+statistics:
+  participant_count: null
+  challenge_count: null
+notes: "Round evidenced by 2600 Thailand GitLab legacy repository (stdio-ctf-2019-legacy), which contains a 'Quantification Round' directory. The source label 'Quantification Round' is preserved here; it may mean Qualification. Exact schedule/details need confirmation from official sources."

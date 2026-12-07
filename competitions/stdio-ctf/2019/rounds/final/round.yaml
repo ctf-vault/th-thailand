@@ -1,0 +1,16 @@
+schema_version: "1.0"
+id: stdio-ctf-2019-final
+competition_id: stdio-ctf
+edition_id: stdio-ctf-2019
+division_id: null
+name: Final Round
+type: final
+delivery: null
+dates:
+  start: null
+  end: null
+verification: needs_scope_review
+statistics:
+  participant_count: null
+  challenge_count: null
+notes: "Round evidenced by 2600 Thailand GitLab legacy repository (stdio-ctf-2019-legacy), which contains a 'Final Round' directory. Exact schedule/details need confirmation from official sources."

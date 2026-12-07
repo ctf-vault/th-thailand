@@ -1,0 +1,16 @@
+schema_version: "1.0"
+id: stdio-ctf-2023-main
+competition_id: stdio-ctf
+edition_id: stdio-ctf-2023
+division_id: null
+name: Main
+type: other
+delivery: null
+dates:
+  start: null
+  end: null
+verification: needs_scope_review
+statistics:
+  participant_count: null
+  challenge_count: null
+notes: "Round structure unconfirmed from official sources. Single legacy repository (stdio-ctf-2023-legacy) is archived as a git submodule at competitions/stdio-ctf/2023/source; it was not decomposed into per-challenge archive records because repository layout/license are not normalized for per-challenge redistribution."

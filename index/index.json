@@ -34,35 +34,89 @@
           "divisions": [],
           "name": "STDiO CTF 2019",
           "path": "competitions/stdio-ctf/2019",
-          "rounds": [],
+          "rounds": [
+            {
+              "challenges": [],
+              "division_id": null,
+              "id": "stdio-ctf-2019-final",
+              "name": "Final Round",
+              "path": "competitions/stdio-ctf/2019/rounds/stdio-ctf-2019-final"
+            },
+            {
+              "challenges": [],
+              "division_id": null,
+              "id": "stdio-ctf-2019-qualification",
+              "name": "Quantification Round",
+              "path": "competitions/stdio-ctf/2019/rounds/stdio-ctf-2019-qualification"
+            }
+          ],
           "year": 2019
         },
         {
           "divisions": [],
           "name": "STDiO CTF 2022",
           "path": "competitions/stdio-ctf/2022",
-          "rounds": [],
+          "rounds": [
+            {
+              "challenges": [],
+              "division_id": null,
+              "id": "stdio-ctf-2022-main",
+              "name": "Main",
+              "path": "competitions/stdio-ctf/2022/rounds/stdio-ctf-2022-main"
+            }
+          ],
           "year": 2022
         },
         {
           "divisions": [],
           "name": "STDiO CTF 2023",
           "path": "competitions/stdio-ctf/2023",
-          "rounds": [],
+          "rounds": [
+            {
+              "challenges": [],
+              "division_id": null,
+              "id": "stdio-ctf-2023-main",
+              "name": "Main",
+              "path": "competitions/stdio-ctf/2023/rounds/stdio-ctf-2023-main"
+            }
+          ],
           "year": 2023
         },
         {
           "divisions": [],
           "name": "STDiO CTF 2024",
           "path": "competitions/stdio-ctf/2024",
-          "rounds": [],
+          "rounds": [
+            {
+              "challenges": [],
+              "division_id": null,
+              "id": "stdio-ctf-2024-final",
+              "name": "Final",
+              "path": "competitions/stdio-ctf/2024/rounds/stdio-ctf-2024-final"
+            },
+            {
+              "challenges": [],
+              "division_id": null,
+              "id": "stdio-ctf-2024-qualification",
+              "name": "Qualification",
+              "path": "competitions/stdio-ctf/2024/rounds/stdio-ctf-2024-qualification"
+            }
+          ],
           "year": 2024
         },
         {
           "divisions": [],
           "name": "STDiO CTF 2025",
           "path": "competitions/stdio-ctf/2025",
-          "rounds": [],
+          "rounds": [
+            {
+              "challenges": [],
+              "division_id": null,
+              "id": "stdio-ctf-2025-main",
+              "name": "Main",
+              "path": "competitions/stdio-ctf/2025/rounds/stdio-ctf-2025-main"
+            }
+          ],
           "year": 2025
         },
         {

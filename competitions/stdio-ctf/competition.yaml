@@ -55,4 +55,13 @@ references:
   url: https://gitlab.com/2600-thailand/stdio/stdio-challenges/stdio-ctf-2025-legacy
   type: official_repository
   accessed: '2026-12-07'
-notes: Thai CTF competition organized by 2600 Thailand (STDiO program context). GitLab 2600-thailand group contains STDiO CTF legacy/challenge repositories for 2019, 2022, 2023, 2024 (qualification/final), 2025, and 2026; edition details should be confirmed from official 2600 Thailand/STDiO sources where possible.
+notes: >-
+  Thai CTF competition organized by 2600 Thailand (STDiO program context).
+  GitLab 2600-thailand STDiO-Challenges group contains archived legacy challenge
+  repositories for 2019, 2022, 2023, 2024 (qualification/final), and 2025.
+  Because no redistribution license was found in those repositories at review
+  time (2026-12-07), upstream sources are referenced as git submodules under
+  the edition/round directories rather than copied into per-challenge original/
+  trees. 2026 has no archived challenge repository in that group at review time.
+  Edition details should be confirmed from official 2600 Thailand/STDiO sources
+  where possible.

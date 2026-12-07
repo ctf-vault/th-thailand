@@ -2,4 +2,112 @@
 # Copy items from templates/archive.yaml into repositories.
 # A registry entry is not permission to redistribute its contents.
 schema_version: "1.0"
-repositories: []
+repositories:
+  - id: stdio-ctf-2019-legacy
+    name: STDiO CTF 2019 legacy
+    url: https://gitlab.com/2600-thailand/stdio/stdio-challenges/stdio-ctf-2019-legacy
+    source_type: git
+    description: 2600 Thailand archived STDiO CTF 2019 challenge repository (contains Quantification Round and Final Round materials).
+    archive_status: archived
+    coverage:
+      competition_ids:
+        - stdio-ctf
+      year: 2019
+    access_method: git
+    license:
+      declared_license: null
+      redistribution: unknown
+      notes: "No license file or license metadata found in the GitLab project at review time. Public availability does not grant redistribution permission; source is referenced as a git submodule only."
+    verification:
+      status: verified
+      last_checked: "2026-12-07"
+  - id: stdio-ctf-2022-legacy
+    name: STDiO CTF 2022 legacy
+    url: https://gitlab.com/2600-thailand/stdio/stdio-challenges/stdio-ctf-2022-legacy
+    source_type: git
+    description: 2600 Thailand archived STDiO CTF 2022 challenge repository.
+    archive_status: archived
+    coverage:
+      competition_ids:
+        - stdio-ctf
+      year: 2022
+    access_method: git
+    license:
+      declared_license: null
+      redistribution: unknown
+      notes: "No license file or license metadata found in the GitLab project at review time. Public availability does not grant redistribution permission; source is referenced as a git submodule only."
+    verification:
+      status: verified
+      last_checked: "2026-12-07"
+  - id: stdio-ctf-2023-legacy
+    name: STDiO CTF 2023 legacy
+    url: https://gitlab.com/2600-thailand/stdio/stdio-challenges/stdio-ctf-2023-legacy
+    source_type: git
+    description: 2600 Thailand archived STDiO CTF 2023 challenge repository.
+    archive_status: archived
+    coverage:
+      competition_ids:
+        - stdio-ctf
+      year: 2023
+    access_method: git
+    license:
+      declared_license: null
+      redistribution: unknown
+      notes: "No license file or license metadata found in the GitLab project at review time. Public availability does not grant redistribution permission; source is referenced as a git submodule only."
+    verification:
+      status: verified
+      last_checked: "2026-12-07"
+  - id: stdio-ctf-2024-qualification-legacy
+    name: STDiO CTF 2024 qualification legacy
+    url: https://gitlab.com/2600-thailand/stdio/stdio-challenges/stdio-ctf-2024-qualification-legacy
+    source_type: git
+    description: 2600 Thailand archived STDiO CTF 2024 qualification round challenge repository.
+    archive_status: archived
+    coverage:
+      competition_ids:
+        - stdio-ctf
+      year: 2024
+    access_method: git
+    license:
+      declared_license: null
+      redistribution: unknown
+      notes: "No license file or license metadata found in the GitLab project at review time. Public availability does not grant redistribution permission; source is referenced as a git submodule only."
+    verification:
+      status: verified
+      last_checked: "2026-12-07"
+  - id: stdio-ctf-2024-final-legacy
+    name: STDiO CTF 2024 final legacy
+    url: https://gitlab.com/2600-thailand/stdio/stdio-challenges/stdio-ctf-2024-final-legacy
+    source_type: git
+    description: 2600 Thailand archived STDiO CTF 2024 final round challenge repository.
+    archive_status: archived
+    coverage:
+      competition_ids:
+        - stdio-ctf
+      year: 2024
+    access_method: git
+    license:
+      declared_license: null
+      redistribution: unknown
+      notes: "No license file or license metadata found in the GitLab project at review time. Public availability does not grant redistribution permission; source is referenced as a git submodule only."
+    verification:
+      status: verified
+      last_checked: "2026-12-07"
+  - id: stdio-ctf-2025-legacy
+    name: STDiO CTF 2025 legacy
+    url: https://gitlab.com/2600-thailand/stdio/stdio-challenges/stdio-ctf-2025-legacy
+    source_type: git
+    description: 2600 Thailand archived STDiO CTF 2025 challenge repository.
+    archive_status: archived
+    coverage:
+      competition_ids:
+        - stdio-ctf
+      year: 2025
+    access_method: git
+    license:
+      declared_license: null
+      redistribution: unknown
+      notes: "No license file or license metadata found in the GitLab project at review time. Public availability does not grant redistribution permission; source is referenced as a git submodule only."
+    verification:
+      status: verified
+      last_checked: "2026-12-07"

@@ -1,0 +1,18 @@
+[submodule "competitions/stdio-ctf/2023/source"]
+	path = competitions/stdio-ctf/2023/source
+	url = https://gitlab.com/2600-thailand/stdio/stdio-challenges/stdio-ctf-2023-legacy.git
+[submodule "competitions/stdio-ctf/2022/source"]
+	path = competitions/stdio-ctf/2022/source
+	url = https://gitlab.com/2600-thailand/stdio/stdio-challenges/stdio-ctf-2022-legacy.git
+[submodule "competitions/stdio-ctf/2019/source"]
+	path = competitions/stdio-ctf/2019/source
+	url = https://gitlab.com/2600-thailand/stdio/stdio-challenges/stdio-ctf-2019-legacy.git
+[submodule "competitions/stdio-ctf/2025/source"]
+	path = competitions/stdio-ctf/2025/source
+	url = https://gitlab.com/2600-thailand/stdio/stdio-challenges/stdio-ctf-2025-legacy.git
+[submodule "competitions/stdio-ctf/2024/rounds/qualification/source"]
+	path = competitions/stdio-ctf/2024/rounds/qualification/source
+	url = https://gitlab.com/2600-thailand/stdio/stdio-challenges/stdio-ctf-2024-qualification-legacy.git
+[submodule "competitions/stdio-ctf/2024/rounds/final/source"]
+	path = competitions/stdio-ctf/2024/rounds/final/source
+	url = https://gitlab.com/2600-thailand/stdio/stdio-challenges/stdio-ctf-2024-final-legacy.git

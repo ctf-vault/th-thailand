@@ -1,4 +1,4 @@
-schema_version: '1.0'
+schema_version: "1.0"
 id: stdio-ctf-2019
 competition_id: stdio-ctf
 year: 2019
@@ -12,13 +12,13 @@ statistics:
   participant_count: null
   challenge_count: null
 references:
-- title: STDiO CTF 2019 legacy (GitLab)
-  url: https://gitlab.com/2600-thailand/stdio/stdio-challenges/stdio-ctf-2019-legacy
-  type: official_repository
-  accessed: '2026-12-07'
-- title: 2600 Thailand About (organizer of STDiO CTF Competition)
-  url: https://2600.in.th/about/
-  type: organizer_announcement
-  accessed: '2026-12-07'
+  - title: STDiO CTF 2019 legacy (GitLab)
+    url: https://gitlab.com/2600-thailand/stdio/stdio-challenges/stdio-ctf-2019-legacy
+    type: official_repository
+    accessed: "2026-12-07"
+  - title: 2600 Thailand About (organizer of STDiO CTF Competition)
+    url: https://2600.in.th/about/
+    type: organizer_announcement
+    accessed: "2026-12-07"
 challenge_materials_imported: false
-notes: Edition evidenced by 2600 Thailand GitLab legacy repository (contains "Quantification Round" and "Final Round" materials). Exact schedule/format/details need confirmation from official 2600 Thailand/STDiO sources.
+notes: "Edition evidenced by 2600 Thailand GitLab legacy repository (contains 'Quantification Round' and 'Final Round' materials). Upstream source is linked as a git submodule at competitions/stdio-ctf/2019/source (commit 643304866688, reviewed 2026-12-07) because no redistribution license was found; challenge files were not copied into per-challenge original/ records. Exact schedule/format/details need confirmation from official 2600 Thailand/STDiO sources."
