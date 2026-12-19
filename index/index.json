@@ -36,14 +36,254 @@
           "path": "competitions/stdio-ctf/2019",
           "rounds": [
             {
-              "challenges": [],
+              "challenges": [
+                {
+                  "category": "crypto",
+                  "id": "stdio-ctf-2019-final-crypto-001",
+                  "name": "100-crypto-chall",
+                  "path": "competitions/stdio-ctf/2019/rounds/stdio-ctf-2019-final/crypto/001-100-crypto-chall",
+                  "slug": "001-100-crypto-chall"
+                },
+                {
+                  "category": "crypto",
+                  "id": "stdio-ctf-2019-final-crypto-002",
+                  "name": "flag-verifier-system",
+                  "path": "competitions/stdio-ctf/2019/rounds/stdio-ctf-2019-final/crypto/002-flag-verifier-system",
+                  "slug": "002-flag-verifier-system"
+                },
+                {
+                  "category": "crypto",
+                  "id": "stdio-ctf-2019-final-crypto-003",
+                  "name": "nsa-knows-the-future",
+                  "path": "competitions/stdio-ctf/2019/rounds/stdio-ctf-2019-final/crypto/003-nsa-knows-the-future",
+                  "slug": "003-nsa-knows-the-future"
+                },
+                {
+                  "category": "forensics",
+                  "id": "stdio-ctf-2019-final-forensics-001",
+                  "name": "corrupt-file",
+                  "path": "competitions/stdio-ctf/2019/rounds/stdio-ctf-2019-final/forensics/001-corrupt-file",
+                  "slug": "001-corrupt-file"
+                },
+                {
+                  "category": "forensics",
+                  "id": "stdio-ctf-2019-final-forensics-002",
+                  "name": "Insecure communication",
+                  "path": "competitions/stdio-ctf/2019/rounds/stdio-ctf-2019-final/forensics/002-insecure-communication",
+                  "slug": "002-insecure-communication"
+                },
+                {
+                  "category": "misc",
+                  "id": "stdio-ctf-2019-final-misc-001",
+                  "name": "Chaining Flag",
+                  "path": "competitions/stdio-ctf/2019/rounds/stdio-ctf-2019-final/misc/001-chaining-flag",
+                  "slug": "001-chaining-flag"
+                },
+                {
+                  "category": "misc",
+                  "id": "stdio-ctf-2019-final-misc-002",
+                  "name": "crack-me-if-you-can",
+                  "path": "competitions/stdio-ctf/2019/rounds/stdio-ctf-2019-final/misc/002-crack-me-if-you-can",
+                  "slug": "002-crack-me-if-you-can"
+                },
+                {
+                  "category": "misc",
+                  "id": "stdio-ctf-2019-final-misc-003",
+                  "name": "Boarding ticket for Tokyo",
+                  "path": "competitions/stdio-ctf/2019/rounds/stdio-ctf-2019-final/misc/003-boarding-ticket-for-tokyo",
+                  "slug": "003-boarding-ticket-for-tokyo"
+                },
+                {
+                  "category": "pwn",
+                  "id": "stdio-ctf-2019-final-pwn-001",
+                  "name": "bof2",
+                  "path": "competitions/stdio-ctf/2019/rounds/stdio-ctf-2019-final/pwn/001-bof2",
+                  "slug": "001-bof2"
+                },
+                {
+                  "category": "pwn",
+                  "id": "stdio-ctf-2019-final-pwn-002",
+                  "name": "echo",
+                  "path": "competitions/stdio-ctf/2019/rounds/stdio-ctf-2019-final/pwn/002-echo",
+                  "slug": "002-echo"
+                },
+                {
+                  "category": "rev",
+                  "id": "stdio-ctf-2019-final-rev-001",
+                  "name": "Missing Function",
+                  "path": "competitions/stdio-ctf/2019/rounds/stdio-ctf-2019-final/rev/001-missing-function",
+                  "slug": "001-missing-function"
+                },
+                {
+                  "category": "rev",
+                  "id": "stdio-ctf-2019-final-rev-002",
+                  "name": "RE 101",
+                  "path": "competitions/stdio-ctf/2019/rounds/stdio-ctf-2019-final/rev/002-re-101",
+                  "slug": "002-re-101"
+                },
+                {
+                  "category": "rev",
+                  "id": "stdio-ctf-2019-final-rev-003",
+                  "name": "RE ENC",
+                  "path": "competitions/stdio-ctf/2019/rounds/stdio-ctf-2019-final/rev/003-re-enc",
+                  "slug": "003-re-enc"
+                },
+                {
+                  "category": "rev",
+                  "id": "stdio-ctf-2019-final-rev-004",
+                  "name": "checker",
+                  "path": "competitions/stdio-ctf/2019/rounds/stdio-ctf-2019-final/rev/004-checker",
+                  "slug": "004-checker"
+                },
+                {
+                  "category": "web",
+                  "id": "stdio-ctf-2019-final-web-001",
+                  "name": "stdio-message-final",
+                  "path": "competitions/stdio-ctf/2019/rounds/stdio-ctf-2019-final/web/001-stdio-message-final",
+                  "slug": "001-stdio-message-final"
+                },
+                {
+                  "category": "web",
+                  "id": "stdio-ctf-2019-final-web-002",
+                  "name": "Secure Storage Service",
+                  "path": "competitions/stdio-ctf/2019/rounds/stdio-ctf-2019-final/web/002-secure-storage-service",
+                  "slug": "002-secure-storage-service"
+                },
+                {
+                  "category": "web",
+                  "id": "stdio-ctf-2019-final-web-003",
+                  "name": "long-xss",
+                  "path": "competitions/stdio-ctf/2019/rounds/stdio-ctf-2019-final/web/003-long-xss",
+                  "slug": "003-long-xss"
+                }
+              ],
               "division_id": null,
               "id": "stdio-ctf-2019-final",
               "name": "Final Round",
               "path": "competitions/stdio-ctf/2019/rounds/stdio-ctf-2019-final"
             },
             {
-              "challenges": [],
+              "challenges": [
+                {
+                  "category": "crypto",
+                  "id": "stdio-ctf-2019-qualification-crypto-001",
+                  "name": "n",
+                  "path": "competitions/stdio-ctf/2019/rounds/stdio-ctf-2019-qualification/crypto/001-n",
+                  "slug": "001-n"
+                },
+                {
+                  "category": "crypto",
+                  "id": "stdio-ctf-2019-qualification-crypto-002",
+                  "name": "secret-iv",
+                  "path": "competitions/stdio-ctf/2019/rounds/stdio-ctf-2019-qualification/crypto/002-secret-iv",
+                  "slug": "002-secret-iv"
+                },
+                {
+                  "category": "crypto",
+                  "id": "stdio-ctf-2019-qualification-crypto-003",
+                  "name": "welcome-challenge",
+                  "path": "competitions/stdio-ctf/2019/rounds/stdio-ctf-2019-qualification/crypto/003-welcome-challenge",
+                  "slug": "003-welcome-challenge"
+                },
+                {
+                  "category": "forensics",
+                  "id": "stdio-ctf-2019-qualification-forensics-001",
+                  "name": "q01 what.mem",
+                  "path": "competitions/stdio-ctf/2019/rounds/stdio-ctf-2019-qualification/forensics/001-q01-what-mem",
+                  "slug": "001-q01-what-mem"
+                },
+                {
+                  "category": "forensics",
+                  "id": "stdio-ctf-2019-qualification-forensics-002",
+                  "name": "q01 what.mem (part 2)",
+                  "path": "competitions/stdio-ctf/2019/rounds/stdio-ctf-2019-qualification/forensics/002-q01-what-mem-part-2",
+                  "slug": "002-q01-what-mem-part-2"
+                },
+                {
+                  "category": "forensics",
+                  "id": "stdio-ctf-2019-qualification-forensics-003",
+                  "name": "q02 eg",
+                  "path": "competitions/stdio-ctf/2019/rounds/stdio-ctf-2019-qualification/forensics/003-q02-eg",
+                  "slug": "003-q02-eg"
+                },
+                {
+                  "category": "misc",
+                  "id": "stdio-ctf-2019-qualification-misc-001",
+                  "name": "archive",
+                  "path": "competitions/stdio-ctf/2019/rounds/stdio-ctf-2019-qualification/misc/001-archive",
+                  "slug": "001-archive"
+                },
+                {
+                  "category": "misc",
+                  "id": "stdio-ctf-2019-qualification-misc-002",
+                  "name": "bigpkt",
+                  "path": "competitions/stdio-ctf/2019/rounds/stdio-ctf-2019-qualification/misc/002-bigpkt",
+                  "slug": "002-bigpkt"
+                },
+                {
+                  "category": "misc",
+                  "id": "stdio-ctf-2019-qualification-misc-003",
+                  "name": "seeme",
+                  "path": "competitions/stdio-ctf/2019/rounds/stdio-ctf-2019-qualification/misc/003-seeme",
+                  "slug": "003-seeme"
+                },
+                {
+                  "category": "pwn",
+                  "id": "stdio-ctf-2019-qualification-pwn-001",
+                  "name": "bof",
+                  "path": "competitions/stdio-ctf/2019/rounds/stdio-ctf-2019-qualification/pwn/001-bof",
+                  "slug": "001-bof"
+                },
+                {
+                  "category": "pwn",
+                  "id": "stdio-ctf-2019-qualification-pwn-002",
+                  "name": "brainfuck",
+                  "path": "competitions/stdio-ctf/2019/rounds/stdio-ctf-2019-qualification/pwn/002-brainfuck",
+                  "slug": "002-brainfuck"
+                },
+                {
+                  "category": "pwn",
+                  "id": "stdio-ctf-2019-qualification-pwn-003",
+                  "name": "uaf",
+                  "path": "competitions/stdio-ctf/2019/rounds/stdio-ctf-2019-qualification/pwn/003-uaf",
+                  "slug": "003-uaf"
+                },
+                {
+                  "category": "rev",
+                  "id": "stdio-ctf-2019-qualification-rev-001",
+                  "name": "RE 102",
+                  "path": "competitions/stdio-ctf/2019/rounds/stdio-ctf-2019-qualification/rev/001-re-102",
+                  "slug": "001-re-102"
+                },
+                {
+                  "category": "rev",
+                  "id": "stdio-ctf-2019-qualification-rev-002",
+                  "name": "RE 201",
+                  "path": "competitions/stdio-ctf/2019/rounds/stdio-ctf-2019-qualification/rev/002-re-201",
+                  "slug": "002-re-201"
+                },
+                {
+                  "category": "rev",
+                  "id": "stdio-ctf-2019-qualification-rev-003",
+                  "name": "re101",
+                  "path": "competitions/stdio-ctf/2019/rounds/stdio-ctf-2019-qualification/rev/003-re101",
+                  "slug": "003-re101"
+                },
+                {
+                  "category": "web",
+                  "id": "stdio-ctf-2019-qualification-web-001",
+                  "name": "q03 stdio-injectme",
+                  "path": "competitions/stdio-ctf/2019/rounds/stdio-ctf-2019-qualification/web/001-q03-stdio-injectme",
+                  "slug": "001-q03-stdio-injectme"
+                },
+                {
+                  "category": "web",
+                  "id": "stdio-ctf-2019-qualification-web-002",
+                  "name": "q5 mylocalfile",
+                  "path": "competitions/stdio-ctf/2019/rounds/stdio-ctf-2019-qualification/web/002-q5-mylocalfile",
+                  "slug": "002-q5-mylocalfile"
+                }
+              ],
               "division_id": null,
               "id": "stdio-ctf-2019-qualification",
               "name": "Quantification Round",
@@ -58,7 +298,162 @@
           "path": "competitions/stdio-ctf/2022",
           "rounds": [
             {
-              "challenges": [],
+              "challenges": [
+                {
+                  "category": "crypto",
+                  "id": "stdio-ctf-2022-main-crypto-001",
+                  "name": "ch6_m1_pudding",
+                  "path": "competitions/stdio-ctf/2022/rounds/stdio-ctf-2022-main/crypto/001-ch6-m1-pudding",
+                  "slug": "001-ch6-m1-pudding"
+                },
+                {
+                  "category": "crypto",
+                  "id": "stdio-ctf-2022-main-crypto-002",
+                  "name": "ch7_m2_byoh",
+                  "path": "competitions/stdio-ctf/2022/rounds/stdio-ctf-2022-main/crypto/002-ch7-m2-byoh",
+                  "slug": "002-ch7-m2-byoh"
+                },
+                {
+                  "category": "crypto",
+                  "id": "stdio-ctf-2022-main-crypto-003",
+                  "name": "ch8_m3_ezdsa",
+                  "path": "competitions/stdio-ctf/2022/rounds/stdio-ctf-2022-main/crypto/003-ch8-m3-ezdsa",
+                  "slug": "003-ch8-m3-ezdsa"
+                },
+                {
+                  "category": "crypto",
+                  "id": "stdio-ctf-2022-main-crypto-004",
+                  "name": "m0_mtp",
+                  "path": "competitions/stdio-ctf/2022/rounds/stdio-ctf-2022-main/crypto/004-m0-mtp",
+                  "slug": "004-m0-mtp"
+                },
+                {
+                  "category": "crypto",
+                  "id": "stdio-ctf-2022-main-crypto-005",
+                  "name": "m2_ezdsa",
+                  "path": "competitions/stdio-ctf/2022/rounds/stdio-ctf-2022-main/crypto/005-m2-ezdsa",
+                  "slug": "005-m2-ezdsa"
+                },
+                {
+                  "category": "forensics",
+                  "id": "stdio-ctf-2022-main-forensics-001",
+                  "name": "ch16_the_stolen_keystore",
+                  "path": "competitions/stdio-ctf/2022/rounds/stdio-ctf-2022-main/forensics/001-ch16-the-stolen-keystore",
+                  "slug": "001-ch16-the-stolen-keystore"
+                },
+                {
+                  "category": "forensics",
+                  "id": "stdio-ctf-2022-main-forensics-004",
+                  "name": "ch17_malicious_document",
+                  "path": "competitions/stdio-ctf/2022/rounds/stdio-ctf-2022-main/forensics/004-ch17-malicious-document",
+                  "slug": "004-ch17-malicious-document"
+                },
+                {
+                  "category": "misc",
+                  "id": "stdio-ctf-2022-main-misc-001",
+                  "name": "ch0_sanity_check",
+                  "path": "competitions/stdio-ctf/2022/rounds/stdio-ctf-2022-main/misc/001-ch0-sanity-check",
+                  "slug": "001-ch0-sanity-check"
+                },
+                {
+                  "category": "misc",
+                  "id": "stdio-ctf-2022-main-misc-001",
+                  "name": "ch19_pyrun",
+                  "path": "competitions/stdio-ctf/2022/rounds/stdio-ctf-2022-main/misc/001-ch19-pyrun",
+                  "slug": "001-ch19-pyrun"
+                },
+                {
+                  "category": "misc",
+                  "id": "stdio-ctf-2022-main-misc-002",
+                  "name": "ch20_lottery_v2",
+                  "path": "competitions/stdio-ctf/2022/rounds/stdio-ctf-2022-main/misc/002-ch20-lottery-v2",
+                  "slug": "002-ch20-lottery-v2"
+                },
+                {
+                  "category": "misc",
+                  "id": "stdio-ctf-2022-main-misc-003",
+                  "name": "ch21_secret_shop",
+                  "path": "competitions/stdio-ctf/2022/rounds/stdio-ctf-2022-main/misc/003-ch21-secret-shop",
+                  "slug": "003-ch21-secret-shop"
+                },
+                {
+                  "category": "misc",
+                  "id": "stdio-ctf-2022-main-misc-004",
+                  "name": "scan-me-please",
+                  "path": "competitions/stdio-ctf/2022/rounds/stdio-ctf-2022-main/misc/004-scan-me-please",
+                  "slug": "004-scan-me-please"
+                },
+                {
+                  "category": "pwn",
+                  "id": "stdio-ctf-2022-main-pwn-001",
+                  "name": "ch1_m1_pwn_bankde_fc",
+                  "path": "competitions/stdio-ctf/2022/rounds/stdio-ctf-2022-main/pwn/001-ch1-m1-pwn-bankde-fc",
+                  "slug": "001-ch1-m1-pwn-bankde-fc"
+                },
+                {
+                  "category": "pwn",
+                  "id": "stdio-ctf-2022-main-pwn-002",
+                  "name": "ch2_m3_super_guesser",
+                  "path": "competitions/stdio-ctf/2022/rounds/stdio-ctf-2022-main/pwn/002-ch2-m3-super-guesser",
+                  "slug": "002-ch2-m3-super-guesser"
+                },
+                {
+                  "category": "pwn",
+                  "id": "stdio-ctf-2022-main-pwn-003",
+                  "name": "ch3_m2_lottery_predictor_game",
+                  "path": "competitions/stdio-ctf/2022/rounds/stdio-ctf-2022-main/pwn/003-ch3-m2-lottery-predictor-game",
+                  "slug": "003-ch3-m2-lottery-predictor-game"
+                },
+                {
+                  "category": "pwn",
+                  "id": "stdio-ctf-2022-main-pwn-004",
+                  "name": "ch4_m4_super_guesser_v2",
+                  "path": "competitions/stdio-ctf/2022/rounds/stdio-ctf-2022-main/pwn/004-ch4-m4-super-guesser-v2",
+                  "slug": "004-ch4-m4-super-guesser-v2"
+                },
+                {
+                  "category": "rev",
+                  "id": "stdio-ctf-2022-main-rev-001",
+                  "name": "al",
+                  "path": "competitions/stdio-ctf/2022/rounds/stdio-ctf-2022-main/rev/001-al",
+                  "slug": "001-al"
+                },
+                {
+                  "category": "rev",
+                  "id": "stdio-ctf-2022-main-rev-002",
+                  "name": "eevee",
+                  "path": "competitions/stdio-ctf/2022/rounds/stdio-ctf-2022-main/rev/002-eevee",
+                  "slug": "002-eevee"
+                },
+                {
+                  "category": "rev",
+                  "id": "stdio-ctf-2022-main-rev-003",
+                  "name": "m2-wa-sm-wa-sm",
+                  "path": "competitions/stdio-ctf/2022/rounds/stdio-ctf-2022-main/rev/003-m2-wa-sm-wa-sm",
+                  "slug": "003-m2-wa-sm-wa-sm"
+                },
+                {
+                  "category": "web",
+                  "id": "stdio-ctf-2022-main-web-001",
+                  "name": "ch12_m1_gif_storage",
+                  "path": "competitions/stdio-ctf/2022/rounds/stdio-ctf-2022-main/web/001-ch12-m1-gif-storage",
+                  "slug": "001-ch12-m1-gif-storage"
+                },
+                {
+                  "category": "web",
+                  "id": "stdio-ctf-2022-main-web-002",
+                  "name": "ch13_m2_racing_shop",
+                  "path": "competitions/stdio-ctf/2022/rounds/stdio-ctf-2022-main/web/002-ch13-m2-racing-shop",
+                  "slug": "002-ch13-m2-racing-shop"
+                },
+                {
+                  "category": "web",
+                  "id": "stdio-ctf-2022-main-web-003",
+                  "name": "ch14_m3_semi_sec_app",
+                  "path": "competitions/stdio-ctf/2022/rounds/stdio-ctf-2022-main/web/003-ch14-m3-semi-sec-app",
+                  "slug": "003-ch14-m3-semi-sec-app"
+                }
+              ],
               "division_id": null,
               "id": "stdio-ctf-2022-main",
               "name": "Main",
@@ -73,7 +468,169 @@
           "path": "competitions/stdio-ctf/2023",
           "rounds": [
             {
-              "challenges": [],
+              "challenges": [
+                {
+                  "category": "crypto",
+                  "id": "stdio-ctf-2023-main-crypto-001",
+                  "name": "3rd_encryption",
+                  "path": "competitions/stdio-ctf/2023/rounds/stdio-ctf-2023-main/crypto/001-3rd-encryption",
+                  "slug": "001-3rd-encryption"
+                },
+                {
+                  "category": "crypto",
+                  "id": "stdio-ctf-2023-main-crypto-002",
+                  "name": "collision",
+                  "path": "competitions/stdio-ctf/2023/rounds/stdio-ctf-2023-main/crypto/002-collision",
+                  "slug": "002-collision"
+                },
+                {
+                  "category": "crypto",
+                  "id": "stdio-ctf-2023-main-crypto-003",
+                  "name": "number_encryptor",
+                  "path": "competitions/stdio-ctf/2023/rounds/stdio-ctf-2023-main/crypto/003-number-encryptor",
+                  "slug": "003-number-encryptor"
+                },
+                {
+                  "category": "crypto",
+                  "id": "stdio-ctf-2023-main-crypto-004",
+                  "name": "run_ch19_crypto_old_fashioned",
+                  "path": "competitions/stdio-ctf/2023/rounds/stdio-ctf-2023-main/crypto/004-run-ch19-crypto-old-fashioned",
+                  "slug": "004-run-ch19-crypto-old-fashioned"
+                },
+                {
+                  "category": "forensics",
+                  "id": "stdio-ctf-2023-main-forensics-001",
+                  "name": "for1_underattack_access.log",
+                  "path": "competitions/stdio-ctf/2023/rounds/stdio-ctf-2023-main/forensics/001-for1-underattack-access-log",
+                  "slug": "001-for1-underattack-access-log"
+                },
+                {
+                  "category": "forensics",
+                  "id": "stdio-ctf-2023-main-forensics-002",
+                  "name": "for2_Encrypted_Traffic_traffic.pcap",
+                  "path": "competitions/stdio-ctf/2023/rounds/stdio-ctf-2023-main/forensics/002-for2-encrypted-traffic-traffic-pcap",
+                  "slug": "002-for2-encrypted-traffic-traffic-pcap"
+                },
+                {
+                  "category": "forensics",
+                  "id": "stdio-ctf-2023-main-forensics-003",
+                  "name": "for4_BrokenDocument.bin",
+                  "path": "competitions/stdio-ctf/2023/rounds/stdio-ctf-2023-main/forensics/003-for4-brokendocument-bin",
+                  "slug": "003-for4-brokendocument-bin"
+                },
+                {
+                  "category": "programming",
+                  "id": "stdio-ctf-2023-main-programming-001",
+                  "name": "bot-portal",
+                  "path": "competitions/stdio-ctf/2023/rounds/stdio-ctf-2023-main/programming/001-bot-portal",
+                  "slug": "001-bot-portal"
+                },
+                {
+                  "category": "programming",
+                  "id": "stdio-ctf-2023-main-programming-002",
+                  "name": "bot-society",
+                  "path": "competitions/stdio-ctf/2023/rounds/stdio-ctf-2023-main/programming/002-bot-society",
+                  "slug": "002-bot-society"
+                },
+                {
+                  "category": "pwn",
+                  "id": "stdio-ctf-2023-main-pwn-001",
+                  "name": "10_easy_The_Winner",
+                  "path": "competitions/stdio-ctf/2023/rounds/stdio-ctf-2023-main/pwn/001-10-easy-the-winner",
+                  "slug": "001-10-easy-the-winner"
+                },
+                {
+                  "category": "pwn",
+                  "id": "stdio-ctf-2023-main-pwn-002",
+                  "name": "11_Badd1e_56e11c0de",
+                  "path": "competitions/stdio-ctf/2023/rounds/stdio-ctf-2023-main/pwn/002-11-badd1e-56e11c0de",
+                  "slug": "002-11-badd1e-56e11c0de"
+                },
+                {
+                  "category": "pwn",
+                  "id": "stdio-ctf-2023-main-pwn-003",
+                  "name": "12_hard_bankd_podcast",
+                  "path": "competitions/stdio-ctf/2023/rounds/stdio-ctf-2023-main/pwn/003-12-hard-bankd-podcast",
+                  "slug": "003-12-hard-bankd-podcast"
+                },
+                {
+                  "category": "pwn",
+                  "id": "stdio-ctf-2023-main-pwn-004",
+                  "name": "9_easy_BabiB0f",
+                  "path": "competitions/stdio-ctf/2023/rounds/stdio-ctf-2023-main/pwn/004-9-easy-babib0f",
+                  "slug": "004-9-easy-babib0f"
+                },
+                {
+                  "category": "rev",
+                  "id": "stdio-ctf-2023-main-rev-001",
+                  "name": "impossible_logic",
+                  "path": "competitions/stdio-ctf/2023/rounds/stdio-ctf-2023-main/rev/001-impossible-logic",
+                  "slug": "001-impossible-logic"
+                },
+                {
+                  "category": "rev",
+                  "id": "stdio-ctf-2023-main-rev-002",
+                  "name": "topterrorist",
+                  "path": "competitions/stdio-ctf/2023/rounds/stdio-ctf-2023-main/rev/002-topterrorist",
+                  "slug": "002-topterrorist"
+                },
+                {
+                  "category": "rev",
+                  "id": "stdio-ctf-2023-main-rev-003",
+                  "name": "wish_dragon",
+                  "path": "competitions/stdio-ctf/2023/rounds/stdio-ctf-2023-main/rev/003-wish-dragon",
+                  "slug": "003-wish-dragon"
+                },
+                {
+                  "category": "rev",
+                  "id": "stdio-ctf-2023-main-rev-004",
+                  "name": "explain_themselves",
+                  "path": "competitions/stdio-ctf/2023/rounds/stdio-ctf-2023-main/rev/004-explain-themselves",
+                  "slug": "004-explain-themselves"
+                },
+                {
+                  "category": "system",
+                  "id": "stdio-ctf-2023-main-system-001",
+                  "name": "noalpha",
+                  "path": "competitions/stdio-ctf/2023/rounds/stdio-ctf-2023-main/system/001-noalpha",
+                  "slug": "001-noalpha"
+                },
+                {
+                  "category": "system",
+                  "id": "stdio-ctf-2023-main-system-002",
+                  "name": "noalpha2",
+                  "path": "competitions/stdio-ctf/2023/rounds/stdio-ctf-2023-main/system/002-noalpha2",
+                  "slug": "002-noalpha2"
+                },
+                {
+                  "category": "web",
+                  "id": "stdio-ctf-2023-main-web-001",
+                  "name": "great_wall",
+                  "path": "competitions/stdio-ctf/2023/rounds/stdio-ctf-2023-main/web/001-great-wall",
+                  "slug": "001-great-wall"
+                },
+                {
+                  "category": "web",
+                  "id": "stdio-ctf-2023-main-web-002",
+                  "name": "pickle2",
+                  "path": "competitions/stdio-ctf/2023/rounds/stdio-ctf-2023-main/web/002-pickle2",
+                  "slug": "002-pickle2"
+                },
+                {
+                  "category": "web",
+                  "id": "stdio-ctf-2023-main-web-003",
+                  "name": "rolling_farm",
+                  "path": "competitions/stdio-ctf/2023/rounds/stdio-ctf-2023-main/web/003-rolling-farm",
+                  "slug": "003-rolling-farm"
+                },
+                {
+                  "category": "web",
+                  "id": "stdio-ctf-2023-main-web-004",
+                  "name": "tctt-mail-server",
+                  "path": "competitions/stdio-ctf/2023/rounds/stdio-ctf-2023-main/web/004-tctt-mail-server",
+                  "slug": "004-tctt-mail-server"
+                }
+              ],
               "division_id": null,
               "id": "stdio-ctf-2023-main",
               "name": "Main",
@@ -88,14 +645,205 @@
           "path": "competitions/stdio-ctf/2024",
           "rounds": [
             {
-              "challenges": [],
+              "challenges": [
+                {
+                  "category": "crypto",
+                  "id": "stdio-ctf-2024-final-crypto-001",
+                  "name": "ch08_Lock",
+                  "path": "competitions/stdio-ctf/2024/rounds/stdio-ctf-2024-final/crypto/001-ch08-lock",
+                  "slug": "001-ch08-lock"
+                },
+                {
+                  "category": "crypto",
+                  "id": "stdio-ctf-2024-final-crypto-002",
+                  "name": "ch07_ZoodiacKiller",
+                  "path": "competitions/stdio-ctf/2024/rounds/stdio-ctf-2024-final/crypto/002-ch07-zoodiackiller",
+                  "slug": "002-ch07-zoodiackiller"
+                },
+                {
+                  "category": "crypto",
+                  "id": "stdio-ctf-2024-final-crypto-003",
+                  "name": "ch16_PrimeDirective",
+                  "path": "competitions/stdio-ctf/2024/rounds/stdio-ctf-2024-final/crypto/003-ch16-primedirective",
+                  "slug": "003-ch16-primedirective"
+                },
+                {
+                  "category": "forensics",
+                  "id": "stdio-ctf-2024-final-forensics-001",
+                  "name": "ch9_VM_Investigation",
+                  "path": "competitions/stdio-ctf/2024/rounds/stdio-ctf-2024-final/forensics/001-ch9-vm-investigation",
+                  "slug": "001-ch9-vm-investigation"
+                },
+                {
+                  "category": "misc",
+                  "id": "stdio-ctf-2024-final-misc-001",
+                  "name": "ch04_RandomHeist",
+                  "path": "competitions/stdio-ctf/2024/rounds/stdio-ctf-2024-final/misc/001-ch04-randomheist",
+                  "slug": "001-ch04-randomheist"
+                },
+                {
+                  "category": "misc",
+                  "id": "stdio-ctf-2024-final-misc-002",
+                  "name": "ch05_CombinationLock",
+                  "path": "competitions/stdio-ctf/2024/rounds/stdio-ctf-2024-final/misc/002-ch05-combinationlock",
+                  "slug": "002-ch05-combinationlock"
+                },
+                {
+                  "category": "misc",
+                  "id": "stdio-ctf-2024-final-misc-003",
+                  "name": "ch15_The Last Dance",
+                  "path": "competitions/stdio-ctf/2024/rounds/stdio-ctf-2024-final/misc/003-ch15-the-last-dance",
+                  "slug": "003-ch15-the-last-dance"
+                },
+                {
+                  "category": "misc",
+                  "id": "stdio-ctf-2024-final-misc-004",
+                  "name": "ch01_We_Will_We_Will_Rockyou",
+                  "path": "competitions/stdio-ctf/2024/rounds/stdio-ctf-2024-final/misc/004-ch01-we-will-we-will-rockyou",
+                  "slug": "004-ch01-we-will-we-will-rockyou"
+                },
+                {
+                  "category": "network",
+                  "id": "stdio-ctf-2024-final-network-001",
+                  "name": "ch11_AgentNetwork",
+                  "path": "competitions/stdio-ctf/2024/rounds/stdio-ctf-2024-final/network/001-ch11-agentnetwork",
+                  "slug": "001-ch11-agentnetwork"
+                },
+                {
+                  "category": "pwn",
+                  "id": "stdio-ctf-2024-final-pwn-001",
+                  "name": "ch02_formatter",
+                  "path": "competitions/stdio-ctf/2024/rounds/stdio-ctf-2024-final/pwn/001-ch02-formatter",
+                  "slug": "001-ch02-formatter"
+                },
+                {
+                  "category": "pwn",
+                  "id": "stdio-ctf-2024-final-pwn-002",
+                  "name": "ch06_auth_end_revenge",
+                  "path": "competitions/stdio-ctf/2024/rounds/stdio-ctf-2024-final/pwn/002-ch06-auth-end-revenge",
+                  "slug": "002-ch06-auth-end-revenge"
+                },
+                {
+                  "category": "system",
+                  "id": "stdio-ctf-2024-final-system-001",
+                  "name": "ch10_HideTheSecret",
+                  "path": "competitions/stdio-ctf/2024/rounds/stdio-ctf-2024-final/system/001-ch10-hidethesecret",
+                  "slug": "001-ch10-hidethesecret"
+                },
+                {
+                  "category": "system",
+                  "id": "stdio-ctf-2024-final-system-002",
+                  "name": "ch14_log2axe",
+                  "path": "competitions/stdio-ctf/2024/rounds/stdio-ctf-2024-final/system/002-ch14-log2axe",
+                  "slug": "002-ch14-log2axe"
+                },
+                {
+                  "category": "system",
+                  "id": "stdio-ctf-2024-final-system-003",
+                  "name": "ch18_VaultOfForest",
+                  "path": "competitions/stdio-ctf/2024/rounds/stdio-ctf-2024-final/system/003-ch18-vaultofforest",
+                  "slug": "003-ch18-vaultofforest"
+                },
+                {
+                  "category": "web",
+                  "id": "stdio-ctf-2024-final-web-001",
+                  "name": "ch12_upload_revenge",
+                  "path": "competitions/stdio-ctf/2024/rounds/stdio-ctf-2024-final/web/001-ch12-upload-revenge",
+                  "slug": "001-ch12-upload-revenge"
+                },
+                {
+                  "category": "web",
+                  "id": "stdio-ctf-2024-final-web-002",
+                  "name": "ch17_codeplayground",
+                  "path": "competitions/stdio-ctf/2024/rounds/stdio-ctf-2024-final/web/002-ch17-codeplayground",
+                  "slug": "002-ch17-codeplayground"
+                }
+              ],
               "division_id": null,
               "id": "stdio-ctf-2024-final",
               "name": "Final",
               "path": "competitions/stdio-ctf/2024/rounds/stdio-ctf-2024-final"
             },
             {
-              "challenges": [],
+              "challenges": [
+                {
+                  "category": "crypto",
+                  "id": "stdio-ctf-2024-qualification-crypto-001",
+                  "name": "ch06_g3n1e",
+                  "path": "competitions/stdio-ctf/2024/rounds/stdio-ctf-2024-qualification/crypto/001-ch06-g3n1e",
+                  "slug": "001-ch06-g3n1e"
+                },
+                {
+                  "category": "forensics",
+                  "id": "stdio-ctf-2024-qualification-forensics-001",
+                  "name": "ch05_7.83hz",
+                  "path": "competitions/stdio-ctf/2024/rounds/stdio-ctf-2024-qualification/forensics/001-ch05-7-83hz",
+                  "slug": "001-ch05-7-83hz"
+                },
+                {
+                  "category": "misc",
+                  "id": "stdio-ctf-2024-qualification-misc-001",
+                  "name": "chall04_real_or_fake",
+                  "path": "competitions/stdio-ctf/2024/rounds/stdio-ctf-2024-qualification/misc/001-chall04-real-or-fake",
+                  "slug": "001-chall04-real-or-fake"
+                },
+                {
+                  "category": "misc",
+                  "id": "stdio-ctf-2024-qualification-misc-002",
+                  "name": "chall_12_real_or_fake_2",
+                  "path": "competitions/stdio-ctf/2024/rounds/stdio-ctf-2024-qualification/misc/002-chall-12-real-or-fake-2",
+                  "slug": "002-chall-12-real-or-fake-2"
+                },
+                {
+                  "category": "network",
+                  "id": "stdio-ctf-2024-qualification-network-001",
+                  "name": "chall_09_BananaNetwork",
+                  "path": "competitions/stdio-ctf/2024/rounds/stdio-ctf-2024-qualification/network/001-chall-09-banananetwork",
+                  "slug": "001-chall-09-banananetwork"
+                },
+                {
+                  "category": "network",
+                  "id": "stdio-ctf-2024-qualification-network-002",
+                  "name": "chall_10_AD_Dump",
+                  "path": "competitions/stdio-ctf/2024/rounds/stdio-ctf-2024-qualification/network/002-chall-10-ad-dump",
+                  "slug": "002-chall-10-ad-dump"
+                },
+                {
+                  "category": "pwn",
+                  "id": "stdio-ctf-2024-qualification-pwn-001",
+                  "name": "ch07_auth_end",
+                  "path": "competitions/stdio-ctf/2024/rounds/stdio-ctf-2024-qualification/pwn/001-ch07-auth-end",
+                  "slug": "001-ch07-auth-end"
+                },
+                {
+                  "category": "pwn",
+                  "id": "stdio-ctf-2024-qualification-pwn-002",
+                  "name": "ch08_tech_bubble_sort",
+                  "path": "competitions/stdio-ctf/2024/rounds/stdio-ctf-2024-qualification/pwn/002-ch08-tech-bubble-sort",
+                  "slug": "002-ch08-tech-bubble-sort"
+                },
+                {
+                  "category": "rev",
+                  "id": "stdio-ctf-2024-qualification-rev-001",
+                  "name": "chall03_ReverseMe",
+                  "path": "competitions/stdio-ctf/2024/rounds/stdio-ctf-2024-qualification/rev/001-chall03-reverseme",
+                  "slug": "001-chall03-reverseme"
+                },
+                {
+                  "category": "web",
+                  "id": "stdio-ctf-2024-qualification-web-001",
+                  "name": "ch01_Confusion",
+                  "path": "competitions/stdio-ctf/2024/rounds/stdio-ctf-2024-qualification/web/001-ch01-confusion",
+                  "slug": "001-ch01-confusion"
+                },
+                {
+                  "category": "web",
+                  "id": "stdio-ctf-2024-qualification-web-002",
+                  "name": "ch02_BeautifulJS",
+                  "path": "competitions/stdio-ctf/2024/rounds/stdio-ctf-2024-qualification/web/002-ch02-beautifuljs",
+                  "slug": "002-ch02-beautifuljs"
+                }
+              ],
               "division_id": null,
               "id": "stdio-ctf-2024-qualification",
               "name": "Qualification",
@@ -110,7 +858,225 @@
           "path": "competitions/stdio-ctf/2025",
           "rounds": [
             {
-              "challenges": [],
+              "challenges": [
+                {
+                  "category": "ai",
+                  "id": "stdio-ctf-2025-main-ai-001",
+                  "name": "flagmcp",
+                  "path": "competitions/stdio-ctf/2025/rounds/stdio-ctf-2025-main/ai/001-flagmcp",
+                  "slug": "001-flagmcp"
+                },
+                {
+                  "category": "ai",
+                  "id": "stdio-ctf-2025-main-ai-002",
+                  "name": "modern-password-2",
+                  "path": "competitions/stdio-ctf/2025/rounds/stdio-ctf-2025-main/ai/002-modern-password-2",
+                  "slug": "002-modern-password-2"
+                },
+                {
+                  "category": "cloud",
+                  "id": "stdio-ctf-2025-main-cloud-001",
+                  "name": "ghost-in-the-bucket",
+                  "path": "competitions/stdio-ctf/2025/rounds/stdio-ctf-2025-main/cloud/001-ghost-in-the-bucket",
+                  "slug": "001-ghost-in-the-bucket"
+                },
+                {
+                  "category": "cloud",
+                  "id": "stdio-ctf-2025-main-cloud-002",
+                  "name": "proxy-web",
+                  "path": "competitions/stdio-ctf/2025/rounds/stdio-ctf-2025-main/cloud/002-proxy-web",
+                  "slug": "002-proxy-web"
+                },
+                {
+                  "category": "crypto",
+                  "id": "stdio-ctf-2025-main-crypto-001",
+                  "name": "7_Oblivious-Oracle",
+                  "path": "competitions/stdio-ctf/2025/rounds/stdio-ctf-2025-main/crypto/001-7-oblivious-oracle",
+                  "slug": "001-7-oblivious-oracle"
+                },
+                {
+                  "category": "crypto",
+                  "id": "stdio-ctf-2025-main-crypto-002",
+                  "name": "8_DivineOracle",
+                  "path": "competitions/stdio-ctf/2025/rounds/stdio-ctf-2025-main/crypto/002-8-divineoracle",
+                  "slug": "002-8-divineoracle"
+                },
+                {
+                  "category": "crypto",
+                  "id": "stdio-ctf-2025-main-crypto-003",
+                  "name": "oracle_of_evenness",
+                  "path": "competitions/stdio-ctf/2025/rounds/stdio-ctf-2025-main/crypto/003-oracle-of-evenness",
+                  "slug": "003-oracle-of-evenness"
+                },
+                {
+                  "category": "forensics",
+                  "id": "stdio-ctf-2025-main-forensics-001",
+                  "name": "21.Sticky Puzzle",
+                  "path": "competitions/stdio-ctf/2025/rounds/stdio-ctf-2025-main/forensics/001-21-sticky-puzzle",
+                  "slug": "001-21-sticky-puzzle"
+                },
+                {
+                  "category": "forensics",
+                  "id": "stdio-ctf-2025-main-forensics-002",
+                  "name": "22.Blind Me",
+                  "path": "competitions/stdio-ctf/2025/rounds/stdio-ctf-2025-main/forensics/002-22-blind-me",
+                  "slug": "002-22-blind-me"
+                },
+                {
+                  "category": "forensics",
+                  "id": "stdio-ctf-2025-main-forensics-003",
+                  "name": "23.SHAW",
+                  "path": "competitions/stdio-ctf/2025/rounds/stdio-ctf-2025-main/forensics/003-23-shaw",
+                  "slug": "003-23-shaw"
+                },
+                {
+                  "category": "forensics",
+                  "id": "stdio-ctf-2025-main-forensics-004",
+                  "name": "24.Junior Investigator",
+                  "path": "competitions/stdio-ctf/2025/rounds/stdio-ctf-2025-main/forensics/004-24-junior-investigator",
+                  "slug": "004-24-junior-investigator"
+                },
+                {
+                  "category": "forensics",
+                  "id": "stdio-ctf-2025-main-forensics-005",
+                  "name": "25.Master Investigator",
+                  "path": "competitions/stdio-ctf/2025/rounds/stdio-ctf-2025-main/forensics/005-25-master-investigator",
+                  "slug": "005-25-master-investigator"
+                },
+                {
+                  "category": "misc",
+                  "id": "stdio-ctf-2025-main-misc-001",
+                  "name": "sanity_check",
+                  "path": "competitions/stdio-ctf/2025/rounds/stdio-ctf-2025-main/misc/001-sanity-check",
+                  "slug": "001-sanity-check"
+                },
+                {
+                  "category": "mobile",
+                  "id": "stdio-ctf-2025-main-mobile-001",
+                  "name": "canvas",
+                  "path": "competitions/stdio-ctf/2025/rounds/stdio-ctf-2025-main/mobile/001-canvas",
+                  "slug": "001-canvas"
+                },
+                {
+                  "category": "mobile",
+                  "id": "stdio-ctf-2025-main-mobile-002",
+                  "name": "endless_runner",
+                  "path": "competitions/stdio-ctf/2025/rounds/stdio-ctf-2025-main/mobile/002-endless-runner",
+                  "slug": "002-endless-runner"
+                },
+                {
+                  "category": "mobile",
+                  "id": "stdio-ctf-2025-main-mobile-003",
+                  "name": "log_cat",
+                  "path": "competitions/stdio-ctf/2025/rounds/stdio-ctf-2025-main/mobile/003-log-cat",
+                  "slug": "003-log-cat"
+                },
+                {
+                  "category": "network",
+                  "id": "stdio-ctf-2025-main-network-001",
+                  "name": "legacyline",
+                  "path": "competitions/stdio-ctf/2025/rounds/stdio-ctf-2025-main/network/001-legacyline",
+                  "slug": "001-legacyline"
+                },
+                {
+                  "category": "pwn",
+                  "id": "stdio-ctf-2025-main-pwn-001",
+                  "name": "F1-F2-FD",
+                  "path": "competitions/stdio-ctf/2025/rounds/stdio-ctf-2025-main/pwn/001-f1-f2-fd",
+                  "slug": "001-f1-f2-fd"
+                },
+                {
+                  "category": "pwn",
+                  "id": "stdio-ctf-2025-main-pwn-002",
+                  "name": "Fastest-Lap-Analyzer",
+                  "path": "competitions/stdio-ctf/2025/rounds/stdio-ctf-2025-main/pwn/002-fastest-lap-analyzer",
+                  "slug": "002-fastest-lap-analyzer"
+                },
+                {
+                  "category": "pwn",
+                  "id": "stdio-ctf-2025-main-pwn-003",
+                  "name": "McBullRacing-Steering-Wheel",
+                  "path": "competitions/stdio-ctf/2025/rounds/stdio-ctf-2025-main/pwn/003-mcbullracing-steering-wheel",
+                  "slug": "003-mcbullracing-steering-wheel"
+                },
+                {
+                  "category": "pwn",
+                  "id": "stdio-ctf-2025-main-pwn-004",
+                  "name": "MutedRadio",
+                  "path": "competitions/stdio-ctf/2025/rounds/stdio-ctf-2025-main/pwn/004-mutedradio",
+                  "slug": "004-mutedradio"
+                },
+                {
+                  "category": "rev",
+                  "id": "stdio-ctf-2025-main-rev-001",
+                  "name": "18_Valaheadvala",
+                  "path": "competitions/stdio-ctf/2025/rounds/stdio-ctf-2025-main/rev/001-18-valaheadvala",
+                  "slug": "001-18-valaheadvala"
+                },
+                {
+                  "category": "rev",
+                  "id": "stdio-ctf-2025-main-rev-002",
+                  "name": "20_golden-ticket",
+                  "path": "competitions/stdio-ctf/2025/rounds/stdio-ctf-2025-main/rev/002-20-golden-ticket",
+                  "slug": "002-20-golden-ticket"
+                },
+                {
+                  "category": "system",
+                  "id": "stdio-ctf-2025-main-system-001",
+                  "name": "15_web-user",
+                  "path": "competitions/stdio-ctf/2025/rounds/stdio-ctf-2025-main/system/001-15-web-user",
+                  "slug": "001-15-web-user"
+                },
+                {
+                  "category": "system",
+                  "id": "stdio-ctf-2025-main-system-002",
+                  "name": "16_easy-marshal",
+                  "path": "competitions/stdio-ctf/2025/rounds/stdio-ctf-2025-main/system/002-16-easy-marshal",
+                  "slug": "002-16-easy-marshal"
+                },
+                {
+                  "category": "web",
+                  "id": "stdio-ctf-2025-main-web-001",
+                  "name": "1_SQL-injection-tutorial",
+                  "path": "competitions/stdio-ctf/2025/rounds/stdio-ctf-2025-main/web/001-1-sql-injection-tutorial",
+                  "slug": "001-1-sql-injection-tutorial"
+                },
+                {
+                  "category": "web",
+                  "id": "stdio-ctf-2025-main-web-002",
+                  "name": "Are you mine yet?",
+                  "path": "competitions/stdio-ctf/2025/rounds/stdio-ctf-2025-main/web/002-are-you-mine-yet",
+                  "slug": "002-are-you-mine-yet"
+                },
+                {
+                  "category": "web",
+                  "id": "stdio-ctf-2025-main-web-003",
+                  "name": "XSS_IS_DEAD",
+                  "path": "competitions/stdio-ctf/2025/rounds/stdio-ctf-2025-main/web/003-xss-is-dead",
+                  "slug": "003-xss-is-dead"
+                },
+                {
+                  "category": "web",
+                  "id": "stdio-ctf-2025-main-web-004",
+                  "name": "companywiki",
+                  "path": "competitions/stdio-ctf/2025/rounds/stdio-ctf-2025-main/web/004-companywiki",
+                  "slug": "004-companywiki"
+                },
+                {
+                  "category": "web",
+                  "id": "stdio-ctf-2025-main-web-005",
+                  "name": "csp_l3ak",
+                  "path": "competitions/stdio-ctf/2025/rounds/stdio-ctf-2025-main/web/005-csp-l3ak",
+                  "slug": "005-csp-l3ak"
+                },
+                {
+                  "category": "web",
+                  "id": "stdio-ctf-2025-main-web-006",
+                  "name": "npm_treasure",
+                  "path": "competitions/stdio-ctf/2025/rounds/stdio-ctf-2025-main/web/006-npm-treasure",
+                  "slug": "006-npm-treasure"
+                }
+              ],
               "division_id": null,
               "id": "stdio-ctf-2025-main",
               "name": "Main",
